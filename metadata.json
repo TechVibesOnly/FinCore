@@ -1,0 +1,6 @@
+{
+  "name": "FinCore Architecture Console",
+  "description": "Interactive technical explorer, system topology, API specs, scale engines, and high-fidelity FDIC-insured business account hub with real-time transfer simulations for FinCore OS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
